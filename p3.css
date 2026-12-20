@@ -9,7 +9,7 @@
     margin: 0;
     color: white;
     font-family: Arial, "Microsoft JhengHei", sans-serif;
-    background: #061b9c;
+    background: #023e8a;
     scroll-behavior: smooth;
 }
 
@@ -19,7 +19,6 @@
 .p3-menu {
     width: 100%;
     min-height: 100vh;
-
     position: relative;
     overflow: hidden;
 
@@ -74,7 +73,7 @@
 }
 
 .menu-content h1 {
-    font-size: 55px;
+    font-size: 50px;
     letter-spacing: 6px;
 
     color: white;
@@ -156,13 +155,11 @@
 
     padding: 80px 10%;
 
-    background: linear-gradient(
-        to bottom,
-        #0755c7,
-        #071b9c
-    );
+    background: #3173d6,
+        
+    ;
 
-    border-top: 1px solid rgba(255,255,255,0.3);
+    
 }
 
 .p3-section h2 {
@@ -191,6 +188,76 @@
     letter-spacing: 5px;
 }
 
+
+
+.p3-page {
+    margin: 0;
+    color: white;
+    font-family: Arial, "Microsoft JhengHei", sans-serif;
+    background-color: #2f42b8;
+
+    background-image:
+        linear-gradient(
+            rgba(120, 210, 255, 0.15) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(120, 210, 255, 0.15) 1px,
+            transparent 1px
+        );
+
+    background-size: 50px 50px;
+    background-attachment: fixed;
+    scroll-behavior: smooth;
+}
+
+
+
+
+.character-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+
+
+
+.character-card {
+    width: 300px;
+    text-align: center;
+    padding: 15px;
+}
+
+.character-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+}
+
+
+.character-main img {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.character-others {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.character-others img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+}
 
 /* ===== 手機版 ===== */
 
