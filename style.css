@@ -182,6 +182,25 @@ footer {
 .p4-locked:hover .locked-message {
     opacity: 1;
 }
+.official-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.official-links a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.official-links span {
+    color: #555;
+}
+
 
 /* 手機版 */
 @media (max-width: 700px) {
