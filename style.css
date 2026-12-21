@@ -142,6 +142,46 @@ footer {
     padding: 25px;
     color: #888;
 }
+/* P4 暫停開放 */
+.p4-locked {
+    position: relative;
+    overflow: hidden;
+    cursor: not-allowed;
+}
+
+/* 平常保持正常顏色 */
+.p4-locked img {
+    filter: grayscale(0%);
+    opacity: 1;
+    transition: 0.3s;
+}
+
+/* 滑鼠移上去才變灰 */
+.p4-locked:hover img {
+    filter: grayscale(100%);
+    opacity: 0.5;
+}
+
+/* 提示文字 */
+.locked-message {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 15px 25px;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+/* 滑鼠移上去顯示文字 */
+.p4-locked:hover .locked-message {
+    opacity: 1;
+}
 
 /* 手機版 */
 @media (max-width: 700px) {
