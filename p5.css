@@ -237,6 +237,20 @@
 }
 
 
+
+.persona-hover {
+    cursor: pointer;
+    transition: transform 1s ease,
+                filter 0.01s ease;
+
+}
+
+/* 滑鼠移上去 */
+.persona-hover:hover {
+    transform: translateY(-15px) scale(1.06);
+    filter: drop-shadow(0 12px 12px rgba(255, 20, 40, 0.6));
+}
+
 /* ===== 手機版 ===== */
 
 @media (max-width: 600px) {
